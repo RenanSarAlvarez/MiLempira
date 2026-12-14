@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "328614033333",
+    "project_id": "milempira",
+    "storage_bucket": "milempira.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328614033333:android:0af031d461bbc33e704bfc",
+        "android_client_info": {
+          "package_name": "com.renansarmiento.milempira"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCh4M51BQEUTtrPkl_35eR3ewJji0OHHj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
