@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:go_router/go_router.dart';
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
@@ -30,31 +31,44 @@ class WelcomeScreen extends StatelessWidget {
                       size: 60,
                     ),
                   ),
+
                   const SizedBox(height: 32),
+
                   Text(
                     'MiLempira',
                     style: theme.textTheme.headlineLarge?.copyWith(
                       fontWeight: FontWeight.bold,
                     ),
                   ),
+
                   const SizedBox(height: 12),
+
                   Text(
                     'Tu dinero, bajo tu control.',
                     textAlign: TextAlign.center,
                     style: theme.textTheme.titleMedium,
                   ),
+
                   const SizedBox(height: 20),
+
                   Text(
                     'Organiza tus gastos, alcanza tus metas '
                     'y toma mejores decisiones financieras.',
                     textAlign: TextAlign.center,
                     style: theme.textTheme.bodyLarge,
                   ),
+
                   const SizedBox(height: 48),
-                  FilledButton(onPressed: null, child: const Text('Comenzar')),
+
+                  FilledButton(
+                    onPressed: () => context.go('/register'),
+                    child: const Text('Comenzar'),
+                  ),
+
                   const SizedBox(height: 16),
+
                   TextButton(
-                    onPressed: null,
+                    onPressed: () => context.go('/login'),
                     child: const Text('Ya tengo una cuenta'),
                   ),
                 ],
